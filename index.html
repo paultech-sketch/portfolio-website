@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Your Name — Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="site-title">Your Name</h1>
+      <p class="tagline">Developer • Designer • Problem solver</p>
+      <nav class="top-nav">
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="hero" class="hero">
+      <h2>Crafting thoughtful, usable web experiences.</h2>
+      <p class="lead">I'm a developer who builds clean, accessible websites and apps. Below are some selected projects.</p>
+    </section>
+
+    <section id="projects" class="projects">
+      <h2>Selected projects</h2>
+      <div class="project-list" id="project-list"></div>
+    </section>
+
+    <section id="about" class="about">
+      <h2>About me</h2>
+      <p>Short bio. Mention your skills, technologies, and what you're looking for.</p>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:you@example.com">you@example.com</a></p>
+    </section>
+  </main>
+
+  <template id="project-template">
+    <article class="project-card">
+      <h3 class="project-title"></h3>
+      <p class="project-desc"></p>
+      <p class="project-techs"></p>
+      <div class="project-links">
+        <a class="project-link" target="_blank" rel="noopener noreferrer">View</a>
+        <a class="project-source" target="_blank" rel="noopener noreferrer">Source</a>
+      </div>
+    </article>
+  </template>
+
+  <footer class="site-footer">
+    <div class="container">© Your Name — Built with HTML, CSS, and a little JavaScript.</div>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
